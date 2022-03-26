@@ -8,5 +8,6 @@ In order to work the registration properly it is needed to create one within reg
 
 ![image](https://user-images.githubusercontent.com/15068798/160256872-c75b16fd-8f85-46fb-9acc-850fc19fcbfa.png)
 
+Regarding the `label`, contact the administrator, so that it is set to ENV variable as well, as the current webpage counts only with one valid registration at a time.
 
 
