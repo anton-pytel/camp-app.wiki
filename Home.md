@@ -14,7 +14,9 @@ Regarding the `label`, contact the administrator, so that it is set to ENV varia
 
 # Tricks
 Once logged in as staff or superadmin - django cms toolbar appears instead of the webpage menu. 
-- If you want to adjust content press spacebar or the very right icon and start editing details in [Content-adjustment](https://github.com/anton-pytel/camp-app/wiki/Content-adjustment) page.
+- If you want to adjust content press Edit and then - keyboard spacebar or the very right icon and start editing details in [Content-adjustment](https://github.com/anton-pytel/camp-app/wiki/Content-adjustment) page.
+![image](https://user-images.githubusercontent.com/15068798/160258021-a9b885d4-730a-4d40-bd02-627f30d6c910.png)
+
 - if you want to use app's menu then use disable toolbar functionality.
 ![image](https://user-images.githubusercontent.com/15068798/160257945-aeb0ec56-35dc-4cb8-acf6-7a2482f4c9a2.png)
 - In case you want to have the toolbar back log out - log in and it is back.
