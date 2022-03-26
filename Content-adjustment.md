@@ -26,6 +26,17 @@ NOTE: it is possible to use css and html inside text, but it is needed to press 
 ![image](https://user-images.githubusercontent.com/15068798/160259449-437b0862-f515-457c-adb6-49e9a526cd23.png)
 
 
+# Steps to upload video or documents
+1. Open camp-admin -> Filer-Folders -> data-upload - select the folder by clicking on it.
+![image](https://user-images.githubusercontent.com/15068798/160259619-39b92f92-faaa-4d8f-b4d6-750958dd186b.png)
+2. Drag and drop data here - the same restriction about 20MB is here as well.
+3. Check the url of the created file and that url can be referenced within content adjustments.
+![image](https://user-images.githubusercontent.com/15068798/160259720-e3c5d188-2850-4ee4-8fc6-22b47a11bb5f.png)
+4. usage of this link is shown on the video linking.
+![image](https://user-images.githubusercontent.com/15068798/160259795-916263dd-62ce-4c23-b90f-54b3e6b516a2.png)
+
+
+
 
 
 
