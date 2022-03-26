@@ -11,8 +11,7 @@
 6. In order to delete image open back admin part.
 ![image](https://user-images.githubusercontent.com/15068798/160257825-c382c724-6fb0-46af-aa0d-119b0a849272.png)
 7. Select unwanted image and delete in bulk or one by one. Always it is needed to confirm the deletion.
-![image](https://user-images.githubusercontent.com/15068798/160257846-1b005054-6d9d-4cb5-875a-85d68b5d89d8.png)
-
+![160257846-1b005054-6d9d-4cb5-875a-85d68b5d89d8](https://user-images.githubusercontent.com/15068798/160260765-2ca287a7-c3ee-43e4-b0a5-b3f570b2ae85.png)
 
 
 
