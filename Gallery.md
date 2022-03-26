@@ -7,7 +7,12 @@
 ![image](https://user-images.githubusercontent.com/15068798/160257159-fd6d5a4a-6c92-4e37-8afe-f635f5ad7fdb.png)
 4. Drag and drop the images to the webpage. it is accessible only for logged staff/superadmin users.
 ![image](https://user-images.githubusercontent.com/15068798/160257254-e33ddbef-ffe0-4ee5-a183-9ee27f7a7301.png)
-5. It will take some time, so be patient, if an error message `413 - Entity Too Large appears`, upload in smaller chunks. For now 20MB can be uploaded at once.
+5. It will take some time, so be patient, if an error message `413 - Entity Too Large appears`, upload in smaller chunks. For now 20MB can be uploaded at once. But it is possible to do it in parallel. 
+6. In order to delete image open back admin part.
+![image](https://user-images.githubusercontent.com/15068798/160257825-c382c724-6fb0-46af-aa0d-119b0a849272.png)
+7. Select unwanted image and delete in bulk or one by one. Always it is needed to confirm the deletion.
+![image](https://user-images.githubusercontent.com/15068798/160257846-1b005054-6d9d-4cb5-875a-85d68b5d89d8.png)
+
 
 
 
