@@ -6,7 +6,7 @@
 3. Upload images - it can be done through admin page, but is more convenient to do through gallery page `https://{domain}/gallery` eg. `https://tabor.farapd.sk`. So select album to be filled in.
 ![image](https://user-images.githubusercontent.com/15068798/160257159-fd6d5a4a-6c92-4e37-8afe-f635f5ad7fdb.png)
 4. Drag and drop the images to the webpage. it is accessible only for logged staff/superadmin users.
-![image](https://user-images.githubusercontent.com/15068798/160257254-e33ddbef-ffe0-4ee5-a183-9ee27f7a7301.png)
+![160257254-e33ddbef-ffe0-4ee5-a183-9ee27f7a7301](https://user-images.githubusercontent.com/15068798/160260791-e21d1b53-03e4-4812-b3b6-5b69bc1fc5dd.png)
 5. It will take some time, so be patient, if an error message `413 - Entity Too Large appears`, upload in smaller chunks. For now 20MB can be uploaded at once. But it is possible to do it in parallel. 
 6. In order to delete image open back admin part.
 ![image](https://user-images.githubusercontent.com/15068798/160257825-c382c724-6fb0-46af-aa0d-119b0a849272.png)
