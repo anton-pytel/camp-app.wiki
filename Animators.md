@@ -17,5 +17,6 @@ In order to have the data filled in above shown in the webpage, it is needed to 
 3. Confirm the plugin with save button.
 4. This will override the static part of the animators. 
 5. Do not forget to publish changes of the adjustment. 
+
 NOTE: this is needed only once, afterwards, only changes within `camp-admin -> Animators` are needed.
 
