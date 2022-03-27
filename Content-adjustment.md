@@ -22,8 +22,11 @@ Example for Vseobecne_info.
 2. When Plugin text for placeholder is selected- then text in the placeholder is shown.
 ![image](https://user-images.githubusercontent.com/15068798/160259406-0d3d2378-626d-47b6-8f65-35a3654dd3ee.png)
 
-NOTE: it is possible to use css and html inside text, but it is needed to press source/zdroj in order to put in css or html format.
+NOTE-1: it is possible to use css and html inside text, but it is needed to press source/zdroj in order to put in css or html format.
 ![image](https://user-images.githubusercontent.com/15068798/160259449-437b0862-f515-457c-adb6-49e9a526cd23.png)
+
+NOTE-2: Do not forget to publish changes so that others can see what was done.
+![image](https://user-images.githubusercontent.com/15068798/160263064-41056198-acaa-4b7e-9ade-49eb5ca3ec64.png)
 
 
 # Steps to upload video or documents
