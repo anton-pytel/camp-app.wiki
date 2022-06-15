@@ -20,3 +20,13 @@ In order to have the data filled in above shown in the webpage, it is needed to 
 
 NOTE: this is needed only once, afterwards, only changes within `camp-admin -> Animators` are needed.
 
+
+
+UPDATE 16.6.2022:
+It is possible to add more data about animators and it is also possible to export them.
+![image](https://user-images.githubusercontent.com/15068798/173941119-c0405e53-ad3b-4838-925c-ceeac1d3c52c.png)
+
+ 
+
+
+
