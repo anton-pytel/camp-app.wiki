@@ -26,6 +26,9 @@ NOTE: this is needed only once, afterwards, only changes within `camp-admin -> A
 It is possible to add more data about animators and it is also possible to export them.
 ![image](https://user-images.githubusercontent.com/15068798/173941119-c0405e53-ad3b-4838-925c-ceeac1d3c52c.png)
 
+![image](https://user-images.githubusercontent.com/15068798/173941318-8b5efc95-d70b-4af1-8103-400ada4f9c62.png)
+
+
  
 
 
